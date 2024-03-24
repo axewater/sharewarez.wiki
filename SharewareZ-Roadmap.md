@@ -1,3 +1,5 @@
+# SHORT TERM
+
 # File and Folder Handling Enhancements
 * Adapt to Various File Types: Support for directories, single files (ISO, ZIP, RAR, EXE), and NFO files.
 * Smart Scanning: Automatically categorize items in a scanned folder as single-file games if they are in the root or if a folder contains only one game-related file alongside an optional NFO file.
@@ -29,7 +31,20 @@
 * Notification subscriptions for updates.
 * An internal messaging system for user and admin communication.
 * Support for multiple libraries and categorization.
-* App indexing for non-game software.
+
 # System and Server Management
 * A cleanup scanner for verifying the existence of game folders.
 * A table for server admin settings to configure global options.
+
+# LONG TERM (some through external plugin support)
+
+* Achievements
+* Run ROM files in browser
+* Run DOSBOX games in browser
+* App indexing for non-game software.
+* Run Any game in browser (games in 'installed' state on the server)
+* GOG integration
+* Steam integration
+* Discord bot
+* Scene unpacker
+* AI chatbot that knows the database and can answer questions and find games for you. What good app has no AI ?
