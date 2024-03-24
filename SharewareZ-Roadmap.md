@@ -1,0 +1,35 @@
+# File and Folder Handling Enhancements
+* Adapt to Various File Types: Support for directories, single files (ISO, ZIP, RAR, EXE), and NFO files.
+* Smart Scanning: Automatically categorize items in a scanned folder as single-file games if they are in the root or if a folder contains only one game-related file alongside an optional NFO file.
+* NFO File Support: Ingest NFO files into the database for display on the website.
+* Scanning Options
+* Enable scanning for NFO files.
+* Choose between using folder names or file names for lookup.
+* Option to store images in a game's folder under 'swimages'.
+* Toggle to overwrite existing images in 'swimages'.
+
+# Database Model Expansions
+* Fields for links to Steam page, purchase options, steam and other reviews.
+* Associate scan jobs with usernames.
+* User interaction features: voting (1-5 stars), reviews, invite system, theme preferences (including dark and light mode), game tags (played, owned, completed), game requests, top 3 favorite genres.
+* Future links for games: cheats, walkthroughs, wikis.
+* Signups for updates on games or reviews.
+* Internal messaging system with admin toggles.
+* Multiple libraries support for game categorization.
+* App indexing for non-game software.
+* Cleanup scanner to remove entries for deleted folders.
+
+# User Interaction and Admin Features
+* User voting and reviews.
+* An invite system with admin-configurable invites.
+* Custom themes with preference settings.
+* Tagging games with specific statuses.
+* A request interface for users to suggest games.
+* Selection of favorite genres for personalized discovery.
+* Notification subscriptions for updates.
+* An internal messaging system for user and admin communication.
+* Support for multiple libraries and categorization.
+* App indexing for non-game software.
+# System and Server Management
+* A cleanup scanner for verifying the existence of game folders.
+* A table for server admin settings to configure global options.
