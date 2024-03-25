@@ -36,6 +36,10 @@
 * A cleanup scanner for verifying the existence of game folders.
 * A table for server admin settings to configure global options.
 
+# MID TERM
+Torrent server
+serve downloads as torrents (optionally)
+
 # LONG TERM (some through external plugin support)
 
 * Achievements
