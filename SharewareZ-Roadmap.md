@@ -1,11 +1,11 @@
 # SHORT TERM
 
 # File and Folder Handling Enhancements
-* DONE - Adapt to Various File Types: Support for directories, single files (ISO, ZIP, RAR, EXE), and NFO files.
-* DONE - Smart Scanning: Automatically categorize items in a scanned folder as single-file games if they are in the root or if a folder contains only one game-related file alongside an optional NFO file.
-* DONE - NFO File Support: Ingest NFO files into the database for display on the website.
+* **DONE **- Adapt to Various File Types: Support for directories, single files (ISO, ZIP, RAR, EXE), and NFO files.
+* **DONE **- Smart Scanning: Automatically categorize items in a scanned folder as single-file games if they are in the root or if a folder contains only one game-related file alongside an optional NFO file.
+* **DONE **- NFO File Support: Ingest NFO files into the database for display on the website.
 * Scanning Options
-* DONE - Enable scanning for NFO files.
+* **DONE **- Enable scanning for NFO files.
 * Choose between using folder names or file names for lookup.
 * Option to store images in a game's folder under 'swimages'.
 * Toggle to overwrite existing images in 'swimages'.
