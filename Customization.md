@@ -33,6 +33,7 @@ Theme files are zipped using the following structure:
 │   ├── admin
 │   │   ├── admin_dashboard.css
 │   │   ├── admin_debug_api.css
+│   │   ├── admin_discord_settings.css
 │   │   ├── admin_game_identify.css
 │   │   ├── admin_manage_downloads.css
 │   │   ├── admin_manage_filters.css
