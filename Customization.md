@@ -88,6 +88,7 @@ The theme.json file contains the theme metadata. It should be formatted as such:
     "author": "Your Name",
     "description": "A brief description of your theme",
     "version": "1.0.0",
+    "compatibility": "1.4.9.4",
     "release_date": "YYYY-MM-DD"
 }
 ```
