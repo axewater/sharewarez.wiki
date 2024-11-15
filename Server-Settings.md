@@ -1,101 +1,33 @@
 # Features
 
-Work in progress. Not yet currently available.
-
 ## Enable User Invite System
+
+Allow users to invite other users. Admin must provide them with invites first. They have a finite amount of invites as defined by the admin.
 
 ## Enable Server Info Feature
 
+Shows a page under the admin panel that details the server information.
+
 ## Enable Newsletter Feature
 
-## Enable Delete Game on Disk
+Allows admin to send a newsletter.
 
 ## Enable Delete Game on Disk
 
-## Enable Delete Game on Disk
+Allows admin to delete a game from the hard drive. This **DOES NOT** delete only from the database. It actually deletes the game. Use at your **OWN RISK**!
 
-## Enable Delete Game on Disk
+## Enable Game Updates Dynamic Scanning
 
+Allows SharewareZ to scan the defined subdirectory of your games for any update files. This will scan the folder only when the game's page is opened by a user. It is dynamic and will load whatever is in that folder at the time.
 
-SharewareZ ships with some available themes. Administrators can upload additional custom community themes (zip files) on the Admin Dashboard. Users can set their preferred theme under User Preferences.
+### Game Updates Folder Name
 
-## Creating Custom Themes
+The name of the folder that you use to put update files for games. This may be case sensitive on Linux and Docker based environments. This applies to all games that are added as a folder. This will not apply to games added as a file.
 
-Community members are free to create and share custom themes. Themes can be created using CSS, JavaScript, and image customization. Each page has an assigned CSS file. The base.css file can also be used for global application. If a file is not available, the page will be loaded with the resource from the default theme.
+## Enable Extra Files Dynamic Scanning
 
-### Theme Structure
+Allows SharewareZ to scan the defined subdirectory of your games for any extra files. This will scan the folder only when the game's page is opened by a user. It is dynamic and will load whatever is in that folder at the time.
 
-A theme consists of the following components:
+### Extras Folder Name
 
-- A ZIP file containing all theme files
-- A ```theme.json``` file with theme metadata
-- CSS files in a ```css`` folder
-- Optional image files in an ```images``` folder
-
-
-Theme files are zipped using the following structure:
-
-```bash
-├── css
-│   ├── admin
-│   │   ├── admin_dashboard.css
-│   │   ├── admin_debug_api.css
-│   │   ├── admin_discord_settings.css
-│   │   ├── admin_game_identify.css
-│   │   ├── admin_manage_downloads.css
-│   │   ├── admin_manage_filters.css
-│   │   ├── admin_manage_invites.css
-│   │   ├── admin_manage_libraries.css
-│   │   ├── admin_manage_library_create.css
-│   │   ├── admin_manage_scanjobs.css
-│   │   ├── admin_manage_themes.css
-│   │   ├── admin_manage_users.css
-│   │   ├── admin_manage_whitelist.css
-│   │   ├── admin_newsletter.css
-│   │   ├── admin_server_info.css
-│   │   ├── admin_server_settings.css
-│   │   ├── admin_user_create.css
-│   │   ├── admin_user_create_completed.css
-│   │   ├── readme_theme.css
-│   ├── games
-│   │   ├── discover.css
-│   │   ├── game_details.css
-│   │   ├── game_edit_images.css
-│   │   ├── library_browser.css
-│   │   ├── library_filters.css
-│   │   ├── manage_downloads.css
-│   │   ├── popup_menu.css
-│   ├── login
-│   │   ├── confirmation_expired.css
-│   │   ├── confirmation_invalid.css
-│   │   ├── confirmation_success.css
-│   │   ├── login.css
-│   │   ├── registration.css
-│   │   ├── registration_already_confirmed.css
-│   ├── settings
-│   │   ├── settings_panel.css
-│   │   ├── settings_password.css
-│   │   ├── settings_profile_edit.css
-│   │   ├── settings_profile_view.css
-│   ├── site
-│   │   ├── restricted_area.css
-│   │   ├── sidebar.css
-│   │   ├── site_help.css
-│   ├── base.css
-├── images
-├── js
-└── theme.json
-```
-
-The theme.json file contains the theme metadata. It should be formatted as such:
-
-```
-{
-    "name": "Your Theme Name",
-    "author": "Your Name",
-    "description": "A brief description of your theme",
-    "version": "1.0.0",
-    "compatibility": "1.4.9.4",
-    "release_date": "YYYY-MM-DD"
-}
-```
+The name of the folder that you use to put any extra files for games. This may be case sensitive on Linux and Docker based environments. This applies to all games that are added as a folder. This will not apply to games added as a file.
