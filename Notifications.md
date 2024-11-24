@@ -1,6 +1,10 @@
 # Discord Notifications
 
-As an administrator you may setup SharewareZ to post announcements to a Discord channel. This can be configured via config.py, Docker environmental variables, or in the Admin Dashboard.
+As an administrator you may setup SharewareZ to post announcements to a Discord channel. This can be configured via config.py, Docker environmental variables, or in the Admin Dashboard. You can enable Discord notifications for:
+
+* New Game Added
+* New Update File
+* New Extras File
 
 ## Requirements
 
