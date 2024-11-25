@@ -8,6 +8,38 @@
 
 ## Settings
 
+### Interface
+
+#### Show System Logo
+
+Toggles the display of the SharewareZ logo.
+
+#### Show Help Button
+
+Toggles the display of the Help link on the sidebar.
+
+#### Show Weblinks on Details Page
+
+Shows external weblinks (ex: official site, community forums) on the game details page as an icon.
+
+#### Show Version
+
+Shows the current version of SharewareZ on the sidebar.
+
+### Discord Notifications
+
+#### New Games
+
+Sends Discord notifications when a new game is added.
+
+#### Game Updates
+
+Sends a Discord notification when a main game file(s) is updated (if Enable Main Game File Dynamic Scanning is also enabled). Sends a Discord notification when new update files are added (If Enable Game Updates Dynamic Scanning is enabled).
+
+#### Game Extras
+
+Sends a Discord notification when a new extra file is added for a game (if Enable Extra Files Dynamic Scanning is enabled).
+
 ### Features
 
 #### Enable User Invite System
@@ -25,6 +57,10 @@ Allows admin to send a newsletter.
 #### Enable Delete Game on Disk
 
 Allows admin to delete a game from the hard drive. This **DOES NOT** delete only from the database. It actually deletes the game. Use at your **OWN RISK**!
+
+#### Enable Main Game File Dynamic Scanning
+
+Allows SharewareZ to scan the the main game file(s) for updates. It uses Watchdog to monitor the OS logs to see when the main game file(s) have been changed. This setting is required for notifications of main game updates.
 
 #### Enable Game Updates Dynamic Scanning
 
