@@ -34,7 +34,7 @@ Sends Discord notifications when a new game is added.
 
 #### Game Updates
 
-Sends a Discord notification when a main game file(s) is updated (if Enable Main Game File Dynamic Scanning is also enabled). The main game update notifications work for a game added as a folder and a game addded as a file. If the game is added as a folder and contains multiple files (it is uncompressed), the notification will be sent only once even if multiple files are updated. It will not send another notification for 60 minutes if those files are edited again (timer reset with application restart). Sends a Discord notification when new update files are added (If Enable Game Updates Dynamic Scanning is enabled).
+Sends a Discord notification when a main game file(s) is updated (if Enable Main Game File Dynamic Scanning is also enabled). The main game update notifications work for a game added as a folder and a game added as a file. If the game is added as a folder and contains multiple files (it is uncompressed), the notification will be sent only once even if multiple files are updated. It will not send another notification for 60 minutes if those files are edited again (timer reset with application restart). Sends a Discord notification when new update files are added (If Enable Game Updates Dynamic Scanning is enabled).
 
 #### Game Extras
 
@@ -62,13 +62,17 @@ Allows admin to delete a game from the hard drive. This **DOES NOT** delete only
 
 Allows SharewareZ to scan the the main game file(s) for updates. It uses Watchdog to monitor the OS logs to see when the main game file(s) have been changed. This setting is required for notifications of main game updates. This will work for games added as a folder and games added as a file. If a game is added as a folder.
 
-This will monitor for file types defined in the config.py (ALLOWED_FILE_TYPES) and ignore file types defined in the config.py (MONITOR_IGNORE_EXT)
+This will monitor for file types defined in the config.py (ALLOWED_FILE_TYPES) and ignore file types defined in the config.py (MONITOR_IGNORE_EXT).
+
+SharewareZ will only monitor paths defined in the config.py (MONITOR_PATHS). Separate paths with a comma.  (ex: ```['D:\\Test Games\\PC', 'D:\\Test Games\\NES']``` for Windows or ```['/storage']```). Do not set to the root of a drive. Only target game folders or it will monitor system files and throw errors. Non-existant paths will throw an error.
 
 #### Enable Game Updates Dynamic Scanning
 
 Allows SharewareZ to scan the defined subdirectory of your games for any update files. This will scan the folder only when the game's page is opened by a user. It is dynamic and will load whatever is in that folder at the time.
 
-This will monitor for file types defined in the config.py (ALLOWED_FILE_TYPES) and ignore file types defined in the config.py (MONITOR_IGNORE_EXT)
+This will monitor for file types defined in the config.py (ALLOWED_FILE_TYPES) and ignore file types defined in the config.py (MONITOR_IGNORE_EXT).
+
+SharewareZ will only monitor paths defined in the config.py (MONITOR_PATHS). Separate paths with a comma.  (ex: ```['D:\\Test Games\\PC', 'D:\\Test Games\\NES']``` for Windows or ```['/storage']```). Do not set to the root of a drive. Only target game folders or it will monitor system files and throw errors. Non-existant paths will throw an error.
 
 ##### Game Updates Folder Name
 
@@ -78,7 +82,9 @@ The name of the folder that you use to put update files for games. This is case 
 
 Allows SharewareZ to scan the defined subdirectory of your games for any extra files. This will scan the folder only when the game's page is opened by a user. It is dynamic and will load whatever is in that folder at the time.
 
-This will monitor for file types defined in the config.py (ALLOWED_FILE_TYPES) and ignore file types defined in the config.py (MONITOR_IGNORE_EXT)
+This will monitor for file types defined in the config.py (ALLOWED_FILE_TYPES) and ignore file types defined in the config.py (MONITOR_IGNORE_EXT).
+
+SharewareZ will only monitor paths defined in the config.py (MONITOR_PATHS). Separate paths with a comma.  (ex: ```['D:\\Test Games\\PC', 'D:\\Test Games\\NES']``` for Windows or ```['/storage']```). Do not set to the root of a drive. Only target game folders or it will monitor system files and throw errors. Non-existant paths will throw an error.
 
 ##### Extras Folder Name
 
