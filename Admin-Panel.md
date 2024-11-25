@@ -62,9 +62,13 @@ Allows admin to delete a game from the hard drive. This **DOES NOT** delete only
 
 Allows SharewareZ to scan the the main game file(s) for updates. It uses Watchdog to monitor the OS logs to see when the main game file(s) have been changed. This setting is required for notifications of main game updates.
 
+This will monitor for file types defined in the config.py (ALLOWED_FILE_TYPES) and ignore file types defined in the config.py (MONITOR_IGNORE_EXT)
+
 #### Enable Game Updates Dynamic Scanning
 
 Allows SharewareZ to scan the defined subdirectory of your games for any update files. This will scan the folder only when the game's page is opened by a user. It is dynamic and will load whatever is in that folder at the time.
+
+This will monitor for file types defined in the config.py (ALLOWED_FILE_TYPES) and ignore file types defined in the config.py (MONITOR_IGNORE_EXT)
 
 ##### Game Updates Folder Name
 
@@ -73,6 +77,8 @@ The name of the folder that you use to put update files for games. This is case 
 #### Enable Extra Files Dynamic Scanning
 
 Allows SharewareZ to scan the defined subdirectory of your games for any extra files. This will scan the folder only when the game's page is opened by a user. It is dynamic and will load whatever is in that folder at the time.
+
+This will monitor for file types defined in the config.py (ALLOWED_FILE_TYPES) and ignore file types defined in the config.py (MONITOR_IGNORE_EXT)
 
 ##### Extras Folder Name
 
