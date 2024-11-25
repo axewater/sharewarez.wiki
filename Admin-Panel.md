@@ -68,7 +68,7 @@ Allows SharewareZ to scan the defined subdirectory of your games for any update 
 
 ##### Game Updates Folder Name
 
-The name of the folder that you use to put update files for games. This may be case sensitive on Linux and Docker based environments. This applies to all games that are added as a folder. This will not apply to games added as a file.
+The name of the folder that you use to put update files for games. This is case sensitive on Linux and Docker based environments. This applies to all games that are added as a folder. This will not apply to games added as a file.
 
 #### Enable Extra Files Dynamic Scanning
 
@@ -76,7 +76,7 @@ Allows SharewareZ to scan the defined subdirectory of your games for any extra f
 
 ##### Extras Folder Name
 
-The name of the folder that you use to put any extra files for games. This may be case sensitive on Linux and Docker based environments. This applies to all games that are added as a folder. This will not apply to games added as a file.
+The name of the folder that you use to put any extra files for games. This is case sensitive on Linux and Docker based environments. This applies to all games that are added as a folder. This will not apply to games added as a file.
 
 ## Server Info
 
