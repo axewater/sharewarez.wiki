@@ -1,8 +1,12 @@
 # Library Management
 
+## Libraries
+
+## Scan Manager
+
 # Server Management
 
-## Server Settings
+## Settings
 
 ### Features
 
@@ -38,7 +42,23 @@ Allows SharewareZ to scan the defined subdirectory of your games for any extra f
 
 The name of the folder that you use to put any extra files for games. This may be case sensitive on Linux and Docker based environments. This applies to all games that are added as a folder. This will not apply to games added as a file.
 
+## Server Info
+
 # User Management
 
+## Users
+
+## Whitelist
+
+## Invites
+
 # Other Tools
+
+## Downloads
+
+## Discord
+
+## Themes
+
+## Newsletter
 
