@@ -84,7 +84,7 @@ Allows SharewareZ to scan the defined subdirectory of your games for any extra f
 
 This will monitor for file types defined in the config.py (ALLOWED_FILE_TYPES) and ignore file types defined in the config.py (MONITOR_IGNORE_EXT).
 
-SharewareZ will only monitor paths defined in the config.py (MONITOR_PATHS). Separate paths with a comma.  (ex: ```['D:\\Test Games\\PC', 'D:\\Test Games\\NES']``` for Windows or ```['/storage']```). Do not set to the root of a drive. Only target game folders or it will monitor system files and throw errors. Non-existant paths will throw an error.
+SharewareZ will only monitor paths defined in the config.py (MONITOR_PATHS). Separate paths with a comma.  (ex: ```['D:\\Test Games\\PC', 'D:\\Test Games\\NES']``` for Windows or ```['/storage']```). Do not set to the root of a drive. Only target game folders or it will monitor system files and throw errors. Non-existant paths will throw an error. Currently SharewareZ must be restarted to reflect changes made to this setting.
 
 ##### Extras Folder Name
 
