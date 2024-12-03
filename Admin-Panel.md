@@ -119,12 +119,12 @@ You must setup a webhook URL through Discord. For instructions on how to setup w
 
 ### Configuration Settings
 
-| Environmental Variable    | Details| Default|
+| Setting    | Details| Default|
 | :-------- | :------- | :----: |
-| DISCORD_WEBHOOK_URL  | Channel URL to post notifications to.| None |
-| DISCORD_BOT_NAME| Name for Discord bot posting notifications.     | SharewareZ |
-| DISCORD_BOT_AVATAR_URL| URL for image to use as bot's avatar (optional).    | None |
-| SITE_URL| Base URL for links in notification. Set external URL here if applicable.    | `http://127.0.0.1` |
+| Discord Webhook URL| Channel URL to post notifications to.| None |
+| Bot Name| Name for Discord bot posting notifications.     | SharewareZ |
+| Bot Avatar URL| URL for image to use as bot's avatar (optional).    | None |
+| Site URL| Base URL for links in notification. Set external URL here if applicable.    | `http://127.0.0.1` |
 
 ## Themes
 
