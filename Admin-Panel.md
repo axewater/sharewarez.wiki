@@ -106,7 +106,7 @@ The name of the folder that you use to put any extra files for games. This is ca
 
 ## Discord
 
-As an administrator you may setup SharewareZ to post announcements to a Discord channel. This can be configured via config.py, Docker environmental variables, or in the Admin Dashboard. You can enable Discord notifications for:
+As an administrator you may setup SharewareZ to post announcements to a Discord channel. This can be configured in the Admin Dashboard. You can enable Discord notifications for:
 
 * New Game Added
 * Main Game File(s) Updated
